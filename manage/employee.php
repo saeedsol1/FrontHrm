@@ -173,7 +173,8 @@ function can_delete($cur_id) {
 	$employee = get_employees($cur_id, true);
 
 	if($employee['emp_hiredate'] && $employee['emp_hiredate'] != '0000-00-00') {
-		display_error('Employed person cannot be deleted.');
+		// display_error('Employed person cannot be deleted.');  
+		display_error(_('Employed person cannot be deleted.'));
 		return false;
 	}
 	return true;
