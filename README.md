@@ -1,4 +1,5 @@
 # FrontHrm
+گذاشتن ترجمه فازسی و اصلاح بخش کوچیک
 [NotrinosERP](http://notrinos.com/) Payroll & Human Resource Module
 
 [DEMO](http://notrinos.com/fa/index.php)
